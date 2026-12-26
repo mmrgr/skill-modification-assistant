@@ -223,7 +223,7 @@ skills/
 
 ## 质量标准
 
-本项目按成熟开源工具的标准组织：
+本项目按成熟软件工具的标准组织：
 
 - 目标清楚。
 - 行为可预测。
@@ -239,4 +239,4 @@ skills/
 
 ## 许可
 
-MIT License。见 [LICENSE](LICENSE)。
+本项目原创内容采用 [MITNC-1.1（MIT + No Capture）](LICENSE) 源代码许可，不属于 OSI 定义的开源许可。
