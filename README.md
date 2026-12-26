@@ -206,7 +206,7 @@ See [examples/](examples/) for practical update patterns, including over-trigger
 
 ## Quality Bar
 
-This project aims for the standard of mature open-source tooling:
+This project aims for the standard of mature software tooling:
 
 - Clear scope.
 - Predictable behavior.
@@ -218,4 +218,4 @@ This project aims for the standard of mature open-source tooling:
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+Original project content uses [MITNC-1.1 (MIT + No Capture)](LICENSE), a source-available license rather than an OSI-approved open-source license.
